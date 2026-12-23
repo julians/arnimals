@@ -4,29 +4,69 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Tiere im Zimmer</title>
+<title>Tiere und Monstertrucks im Zimmer</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; padding: 20px 16px 40px; background: #bfe3e3; color: #33211c; font: 600 20px/1.3 ui-rounded, system-ui, sans-serif; }
   h1 { margin: 0 0 16px; font-size: 34px; line-height: 1.1; text-align: center; }
-  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; max-width: 960px; margin: auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; max-width: 960px; margin: auto; }
   figure { margin: 0; background: #fff; border-radius: 22px; overflow: hidden; }
   a, img { display: block; }
   img { width: 100%; aspect-ratio: 10 / 7; object-fit: cover; }
   figcaption { padding: 12px 18px 14px; }
+  h2 { margin: 34px 0 6px; font-size: 27px; text-align: center; }
+  p { margin: 0 auto 14px; max-width: 30em; text-align: center; font-size: 17px; }
+  .sizes { display: flex; gap: 10px; padding: 0 16px 16px; }
+  .sizes a { flex: 1; }
+  .sizes img { aspect-ratio: 180 / 56; object-fit: contain; }
 </style>
 </head>
 <body>
 <h1>Tippe auf ein Bild!</h1>
+<h2>Tiere</h2>
 <!-- iOS opens AR for an <a rel="ar"> whose only child is an <img>. -->
-<main>
+<div class="grid">
   <figure><a rel="ar" href="velociraptor.usdz"><img src="velociraptor.jpg" alt="Velociraptor"></a><figcaption>Velociraptor</figcaption></figure>
   <figure><a rel="ar" href="steinadler.usdz"><img src="steinadler.jpg" alt="Steinadler"></a><figcaption>Steinadler</figcaption></figure>
   <figure><a rel="ar" href="together.usdz"><img src="together.jpg" alt="Steinadler und Velociraptor"></a><figcaption>Steinadler und Velociraptor</figcaption></figure>
   <figure><a rel="ar" href="luchs.usdz"><img src="luchs.jpg" alt="Luchs"></a><figcaption>Luchs</figcaption></figure>
-  <figure><a rel="ar" href="monster-truck-toy-size.usdz"><img src="truck.jpg" alt="Kleiner Monstertruck"></a><figcaption>Monstertruck, klein</figcaption></figure>
-  <figure><a rel="ar" href="monster-truck-life-size.usdz"><img src="truck.jpg" alt="Riesiger Monstertruck"></a><figcaption>Monstertruck, riesig (draußen!)</figcaption></figure>
   <figure><a rel="ar" href="fox.usdz"><img src="fox.jpg" alt="Fuchs"></a><figcaption>Fuchs</figcaption></figure>
-</main>
+</div>
+<h2>Monstertrucks</h2>
+<p>Klein passt auf den Tisch. Riesig ist so groß wie in echt, am besten draußen.</p>
+<div class="grid">
+  <figure>
+    <a rel="ar" href="truck-hai-klein.usdz"><img src="truck-hai.jpg" alt="Tigerhai-Truck, klein"></a>
+    <figcaption>Tigerhai-Truck</figcaption>
+    <div class="sizes">
+      <a rel="ar" href="truck-hai-klein.usdz"><img src="klein.svg" alt="Tigerhai-Truck klein"></a>
+      <a rel="ar" href="truck-hai-gross.usdz"><img src="gross.svg" alt="Tigerhai-Truck riesig"></a>
+    </div>
+  </figure>
+  <figure>
+    <a rel="ar" href="truck-t-rex-klein.usdz"><img src="truck-t-rex.jpg" alt="T-Rex-Truck, klein"></a>
+    <figcaption>T-Rex-Truck</figcaption>
+    <div class="sizes">
+      <a rel="ar" href="truck-t-rex-klein.usdz"><img src="klein.svg" alt="T-Rex-Truck klein"></a>
+      <a rel="ar" href="truck-t-rex-gross.usdz"><img src="gross.svg" alt="T-Rex-Truck riesig"></a>
+    </div>
+  </figure>
+  <figure>
+    <a rel="ar" href="truck-feuerwehr-klein.usdz"><img src="truck-feuerwehr.jpg" alt="Feuerwehr-Truck, klein"></a>
+    <figcaption>Feuerwehr-Truck</figcaption>
+    <div class="sizes">
+      <a rel="ar" href="truck-feuerwehr-klein.usdz"><img src="klein.svg" alt="Feuerwehr-Truck klein"></a>
+      <a rel="ar" href="truck-feuerwehr-gross.usdz"><img src="gross.svg" alt="Feuerwehr-Truck riesig"></a>
+    </div>
+  </figure>
+  <figure>
+    <a rel="ar" href="truck-flammen-klein.usdz"><img src="truck-flammen.jpg" alt="Flammen-Truck, klein"></a>
+    <figcaption>Flammen-Truck</figcaption>
+    <div class="sizes">
+      <a rel="ar" href="truck-flammen-klein.usdz"><img src="klein.svg" alt="Flammen-Truck klein"></a>
+      <a rel="ar" href="truck-flammen-gross.usdz"><img src="gross.svg" alt="Flammen-Truck riesig"></a>
+    </div>
+  </figure>
+</div>
 </body>
 </html>
